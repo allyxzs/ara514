@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#c89b62"/>
+  <path d="M84 18 L120 92 L156 18" fill="none" stroke="#2e7d6b" stroke-width="11" stroke-linecap="round"/>
+  <rect x="52" y="96" width="136" height="122" rx="14" fill="#fdfdf8" stroke="#c9b896" stroke-width="3"/>
+  <rect x="104" y="82" width="32" height="24" rx="4" fill="#b4b4b4" stroke="#666666" stroke-width="2"/>
+  <circle cx="120" cy="140" r="27" fill="#b5651d" stroke="#e8dcc0" stroke-width="4"/>
+  <text x="120" y="150" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#fff8e6">RH</text>
+  <rect x="66" y="182" width="108" height="22" rx="4" fill="#3f6d4e"/>
+  <text x="120" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff8e6">ARA 514</text>
+</svg>
