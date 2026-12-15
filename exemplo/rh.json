@@ -1,0 +1,26 @@
+{
+  "referencia": "2026-12-15",
+  "vagas": [
+    { "id": "dev-backend", "titulo": "Dev Backend", "area": "Engenharia", "aberta": true, "vagas": 2 },
+    { "id": "suporte", "titulo": "Analista de Suporte", "area": "Atendimento", "aberta": true, "vagas": 3 }
+  ],
+  "candidatos": [
+    { "nome": "Marina Lopes", "vagaId": "dev-backend", "etapa": "triagem", "diasNaEtapa": 3 },
+    { "nome": "Beatriz Melo", "vagaId": "dev-backend", "etapa": "teste", "diasNaEtapa": 18 },
+    { "nome": "Julia Prado", "vagaId": "dev-backend", "etapa": "contratado", "diasNaEtapa": 0 },
+    { "nome": "Ana Beatriz", "vagaId": "suporte", "etapa": "triagem", "diasNaEtapa": 1 },
+    { "nome": "Gabriel Costa", "vagaId": "suporte", "etapa": "contratado", "diasNaEtapa": 0 }
+  ],
+  "onboarding": [
+    { "pessoa": "Julia Prado", "tarefa": "Retirar notebook e crachá", "feito": true, "prazo": "2026-12-12" },
+    { "pessoa": "Julia Prado", "tarefa": "Treinamento de segurança da informação", "feito": false, "prazo": "2026-12-14" }
+  ],
+  "beneficios": [
+    { "nome": "Plano de saúde", "custoMensalPorPessoa": 480, "aderentes": 42, "elegiveis": 45 },
+    { "nome": "Vale-refeição", "custoMensalPorPessoa": 660, "aderentes": 45, "elegiveis": 45 }
+  ],
+  "clima": [
+    { "dimensao": "Liderança", "notas": [5, 4, 4, 5, 3] },
+    { "dimensao": "Carga de trabalho", "notas": [3, 2, 3, 4, 2] }
+  ]
+}
